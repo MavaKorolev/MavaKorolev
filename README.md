@@ -36,7 +36,7 @@
 
   and +
 
-  Everytime y'all put my name on that list, o lose 10% chances of getting a job
+  Everytime y'all put my name on those, I lose 10% chances of getting a job
   
 </details>
   </tr>
