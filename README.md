@@ -33,6 +33,10 @@
   [Pt-Fashion](https://github.com/pt-fashion)
   
   [Walk of fame](https://github.com/pt-walk-of-fame)
+
+  and +
+
+  Everytime y'all put my name on that list, o lose 10% chances of getting a job
   
 </details>
   </tr>
