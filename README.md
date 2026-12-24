@@ -4,7 +4,7 @@
 
 <table>
   <tr>
-    <td width="47%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <img src="https://github.com/MavaKorolev/MavaKorolev/blob/main/42540.png" width="100%" />
     </td>
     <td width="60%" align="left" valign="top">
