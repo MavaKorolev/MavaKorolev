@@ -4,8 +4,8 @@
 
 <table>
   <tr>
-    <td width="55%" align="center" valign="top">
-      <img src="https://github.com/MavaKorolev/MavaKorolev/blob/main/135%20Sem%20T%C3%ADtulo_20261014200101.png" width="100%" />
+    <td width="47%" align="center" valign="top">
+      <img src="https://github.com/MavaKorolev/MavaKorolev/blob/main/42540.png" width="100%" />
     </td>
     <td width="60%" align="left" valign="top">
 
