@@ -34,7 +34,7 @@
   
   [Walk of fame](https://github.com/pt-walk-of-fame)
 
-  and +
+  and + ・_・;
 
   Everytime y'all put my name on those, I lose 10% chances of getting a job
   
