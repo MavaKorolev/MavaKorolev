@@ -1,23 +1,23 @@
 <p align="center">
-  <img src="https://github.com/MavaKorolev/MavaKorolev/blob/main/32147-removebg-preview.png" width="100%" alt="Header Banner" />
+  <img src="https://github.com/MavaKorolev/MavaKorolev/blob/main/43057.png" width="100%" alt="Header Banner" />
 </p>
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="https://github.com/MavaKorolev/MavaKorolev/blob/main/42540.png" width="100%" />
+      <img src="https://github.com/MavaKorolev/MavaKorolev/blob/main/42828.png" width="100%" />
     </td>
     <td width="60%" align="left" valign="top">
 
-![Floresta](https://github.com/MavaKorolev/MavaKorolev/blob/main/136%20Sem%20T%C3%ADtulo_20261014200406.png)
+![Floresta](https://github.com/MavaKorolev/MavaKorolev/blob/main/Screenshot_20261225_214720_Adobe%20Photoshop%20Express.jpg)
 
-⠀♱. Stra[w](https://mavakorolev.straw.page)
+⠀ᥬᩤ. Stra[w](https://mavakorolev.straw.page)
 
-⠀♱. Pinteres[t](https://pin.it/2fwVy1CMj)
+⠀ᥬᩤ. Pinteres[t](https://pin.it/2fwVy1CMj)
 
-⠀♱. Pronoun[s](https://en.pronouns.page/@Mavakoro)
+⠀ᥬᩤ. Pronoun[s](https://en.pronouns.page/@Mavakoro)
 
-⠀♱. Discor[d](https://discord.com/users/1536794455808540672)
+⠀ᥬᩤ. Discor[d](https://discord.com/users/1536794455808540672)
 
 <details>
   <summary>⠀♱. Mentions</summary>
